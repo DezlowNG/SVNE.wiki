@@ -1,0 +1,1 @@
+Before creating a novel, clone the repository with ```https://github.com/DezlowNG/SVNE```
